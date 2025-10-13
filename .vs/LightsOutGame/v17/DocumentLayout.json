@@ -1,0 +1,421 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\data\\statistics.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\data\\statistics.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\viewmodels\\statisticsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\viewmodels\\statisticsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\viewmodels\\settingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\viewmodels\\settingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\data\\settings.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\data\\settings.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\data\\users.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\data\\users.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\viewmodels\\lightsoutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\viewmodels\\lightsoutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\views\\lightsoutview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\views\\lightsoutview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\models\\cellmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\models\\cellmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\views\\lightsoutview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\views\\lightsoutview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\views\\settingsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\views\\settingsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\views\\settingsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\views\\settingsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\converters\\booltocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\converters\\booltocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\viewmodels\\authviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\viewmodels\\authviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\viewmodels\\aboutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\viewmodels\\aboutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\views\\statisticsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\views\\statisticsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\views\\authview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\views\\authview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\views\\aboutview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\views\\aboutview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\views\\authview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\views\\authview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\views\\aboutview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\views\\aboutview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\views\\statisticsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\views\\statisticsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|c:\\users\\catalin\\source\\repos\\lightsoutgamecellalazarescu\\lightsoutgamecellalazarescu\\lightsoutgame\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{81401B12-0BB6-472F-B351-22D5820A425A}|LightsOutGame\\LightsOutGame.csproj|solutionrelative:lightsoutgame\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\App.xaml",
+              "RelativeDocumentMoniker": "LightsOutGame\\App.xaml",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\App.xaml",
+              "RelativeToolTip": "LightsOutGame\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-02-25T11:48:04.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "users.txt",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Data\\users.txt",
+              "RelativeDocumentMoniker": "LightsOutGame\\Data\\users.txt",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Data\\users.txt",
+              "RelativeToolTip": "LightsOutGame\\Data\\users.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-02-25T13:11:38.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "statistics.txt",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Data\\statistics.txt",
+              "RelativeDocumentMoniker": "LightsOutGame\\Data\\statistics.txt",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Data\\statistics.txt",
+              "RelativeToolTip": "LightsOutGame\\Data\\statistics.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-05-02T12:25:28.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "settings.txt",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Data\\settings.txt",
+              "RelativeDocumentMoniker": "LightsOutGame\\Data\\settings.txt",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Data\\settings.txt",
+              "RelativeToolTip": "LightsOutGame\\Data\\settings.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-02-25T15:39:57.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Commands\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "LightsOutGame\\Commands\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Commands\\RelayCommand.cs",
+              "RelativeToolTip": "LightsOutGame\\Commands\\RelayCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-25T11:08:48.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SettingsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\ViewModels\\SettingsViewModel.cs",
+              "RelativeDocumentMoniker": "LightsOutGame\\ViewModels\\SettingsViewModel.cs",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\ViewModels\\SettingsViewModel.cs",
+              "RelativeToolTip": "LightsOutGame\\ViewModels\\SettingsViewModel.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-25T16:03:27.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StatisticsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\ViewModels\\StatisticsViewModel.cs",
+              "RelativeDocumentMoniker": "LightsOutGame\\ViewModels\\StatisticsViewModel.cs",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\ViewModels\\StatisticsViewModel.cs",
+              "RelativeToolTip": "LightsOutGame\\ViewModels\\StatisticsViewModel.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-25T15:44:03.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LightsOutViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\ViewModels\\LightsOutViewModel.cs",
+              "RelativeDocumentMoniker": "LightsOutGame\\ViewModels\\LightsOutViewModel.cs",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\ViewModels\\LightsOutViewModel.cs",
+              "RelativeToolTip": "LightsOutGame\\ViewModels\\LightsOutViewModel.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAiwE8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-25T11:31:06.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LightsOutView.xaml",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Views\\LightsOutView.xaml",
+              "RelativeDocumentMoniker": "LightsOutGame\\Views\\LightsOutView.xaml",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Views\\LightsOutView.xaml",
+              "RelativeToolTip": "LightsOutGame\\Views\\LightsOutView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-02-25T11:29:19.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SettingsView.xaml",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Views\\SettingsView.xaml",
+              "RelativeDocumentMoniker": "LightsOutGame\\Views\\SettingsView.xaml",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Views\\SettingsView.xaml",
+              "RelativeToolTip": "LightsOutGame\\Views\\SettingsView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-02-25T16:00:54.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LightsOutView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Views\\LightsOutView.xaml.cs",
+              "RelativeDocumentMoniker": "LightsOutGame\\Views\\LightsOutView.xaml.cs",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Views\\LightsOutView.xaml.cs",
+              "RelativeToolTip": "LightsOutGame\\Views\\LightsOutView.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-25T13:18:57.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CellModel.cs",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Models\\CellModel.cs",
+              "RelativeDocumentMoniker": "LightsOutGame\\Models\\CellModel.cs",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Models\\CellModel.cs",
+              "RelativeToolTip": "LightsOutGame\\Models\\CellModel.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-25T11:33:08.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SettingsView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Views\\SettingsView.xaml.cs",
+              "RelativeDocumentMoniker": "LightsOutGame\\Views\\SettingsView.xaml.cs",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Views\\SettingsView.xaml.cs",
+              "RelativeToolTip": "LightsOutGame\\Views\\SettingsView.xaml.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-25T16:15:33.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BoolToColorConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Converters\\BoolToColorConverter.cs",
+              "RelativeDocumentMoniker": "LightsOutGame\\Converters\\BoolToColorConverter.cs",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Converters\\BoolToColorConverter.cs",
+              "RelativeToolTip": "LightsOutGame\\Converters\\BoolToColorConverter.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAABNAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-25T11:44:09.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\ViewModels\\AuthViewModel.cs",
+              "RelativeDocumentMoniker": "LightsOutGame\\ViewModels\\AuthViewModel.cs",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\ViewModels\\AuthViewModel.cs",
+              "RelativeToolTip": "LightsOutGame\\ViewModels\\AuthViewModel.cs",
+              "ViewState": "AQIAAHIAAAAAAAAAAAAAAHsAAABaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-25T11:12:50.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AboutViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\ViewModels\\AboutViewModel.cs",
+              "RelativeDocumentMoniker": "LightsOutGame\\ViewModels\\AboutViewModel.cs",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\ViewModels\\AboutViewModel.cs",
+              "RelativeToolTip": "LightsOutGame\\ViewModels\\AboutViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACIAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-25T16:31:53.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Models\\UserModel.cs",
+              "RelativeDocumentMoniker": "LightsOutGame\\Models\\UserModel.cs",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Models\\UserModel.cs",
+              "RelativeToolTip": "LightsOutGame\\Models\\UserModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAABLAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-25T11:10:55.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "LightsOutGame\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\MainWindow.xaml.cs",
+              "RelativeToolTip": "LightsOutGame\\MainWindow.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-25T11:23:03.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "StatisticsView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Views\\StatisticsView.xaml.cs",
+              "RelativeDocumentMoniker": "LightsOutGame\\Views\\StatisticsView.xaml.cs",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Views\\StatisticsView.xaml.cs",
+              "RelativeToolTip": "LightsOutGame\\Views\\StatisticsView.xaml.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABkAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-25T16:13:08.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Views\\AuthView.xaml.cs",
+              "RelativeDocumentMoniker": "LightsOutGame\\Views\\AuthView.xaml.cs",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Views\\AuthView.xaml.cs",
+              "RelativeToolTip": "LightsOutGame\\Views\\AuthView.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-25T12:35:18.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AboutView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Views\\AboutView.xaml.cs",
+              "RelativeDocumentMoniker": "LightsOutGame\\Views\\AboutView.xaml.cs",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Views\\AboutView.xaml.cs",
+              "RelativeToolTip": "LightsOutGame\\Views\\AboutView.xaml.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABkAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-25T16:10:58.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AuthView.xaml",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Views\\AuthView.xaml",
+              "RelativeDocumentMoniker": "LightsOutGame\\Views\\AuthView.xaml",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Views\\AuthView.xaml",
+              "RelativeToolTip": "LightsOutGame\\Views\\AuthView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-02-25T11:19:42.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AboutView.xaml",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Views\\AboutView.xaml",
+              "RelativeDocumentMoniker": "LightsOutGame\\Views\\AboutView.xaml",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Views\\AboutView.xaml",
+              "RelativeToolTip": "LightsOutGame\\Views\\AboutView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-02-25T16:06:09.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "StatisticsView.xaml",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Views\\StatisticsView.xaml",
+              "RelativeDocumentMoniker": "LightsOutGame\\Views\\StatisticsView.xaml",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\Views\\StatisticsView.xaml",
+              "RelativeToolTip": "LightsOutGame\\Views\\StatisticsView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-02-25T15:41:46.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "LightsOutGame\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Catalin\\source\\repos\\LightsOutGameCellaLazarescu\\LightsOutGameCellaLazarescu\\LightsOutGame\\MainWindow.xaml",
+              "RelativeToolTip": "LightsOutGame\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-02-25T10:59:21.989Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
