@@ -6,6 +6,10 @@ README.md – Lights Out Game
 ![Platform](https://img.shields.io/badge/platform-Windows-blue)
 ![Language](https://img.shields.io/badge/language-C%23-178600)
 ![UI](https://img.shields.io/badge/UI-WPF-6A0DAD)
+![Issues](https://img.shields.io/github/issues/CellaIoana/LightsOutGame)
+![PRs](https://img.shields.io/github/issues-pr/CellaIoana/LightsOutGame)
+![Last commit](https://img.shields.io/github/last-commit/CellaIoana/LightsOutGame)
+![Repo size](https://img.shields.io/github/repo-size/CellaIoana/LightsOutGame)
 
 ## 🧠 Overview
 **LightsOutGame** is a classic puzzle game developed in C# using Windows Presentation Foundation (WPF) and the MVVM (Model–View–ViewModel) design pattern.  
