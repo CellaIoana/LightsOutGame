@@ -92,7 +92,7 @@ Below are a few screenshots showcasing the **Lights Out Game** in action:
 
 ### Steps to Run
 ```bash
-git clone https://github.com/CellaIoana LightsOutGame.git
+git clone https://github.com/CellaIoana/LightsOutGame.git
 cd LightsOutGameCellaLazarescu
 ```
 1. Open `LightsOutGame.sln` in Visual Studio  
